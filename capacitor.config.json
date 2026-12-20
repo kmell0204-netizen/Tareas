@@ -1,0 +1,13 @@
+{
+  "appId": "com.controlpersonalizado.pro",
+  "appName": "Control Personalizado Pro",
+  "webDir": "www",
+  "backgroundColor": "#020b18",
+  "server": { "androidScheme": "https" },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#d4af37"
+    }
+  }
+}
