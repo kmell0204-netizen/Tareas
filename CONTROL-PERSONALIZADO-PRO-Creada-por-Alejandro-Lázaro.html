@@ -1320,7 +1320,24 @@
     }
   </style>
 
-<style>html, body { overflow: hidden !important; width: 100vw !important; height: 100vh !important; margin:0 !important; padding:0 !important; }</style><style id="bk-v5-style">#bk-v5-panel{display:none;position:fixed;inset:0;z-index:9600;background:#0b1220;overflow:auto;padding:16px 14px 48px;color:#e8f0ff;font-family:system-ui,sans-serif;box-sizing:border-box}.bk-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;border-bottom:1px solid #1e3a8a;padding-bottom:10px;gap:10px}.bk-header h2{margin:0;font-size:15px;color:#ffd54a;line-height:1.3;flex:1}.bk-header h2 small{display:block;font-size:11px;color:#90caf9;font-weight:normal;margin-top:2px}.bk-close-btn{background:#1e3a8a;color:#fff;border:none;padding:8px 12px;border-radius:8px;font-weight:bold;cursor:pointer;flex-shrink:0}.bk-card{background:#0a1220;border:1.5px solid #2f80ff;border-radius:16px;padding:16px;margin:0 0 16px;box-shadow:0 4px 15px rgba(0,0,0,.3)}.bk-card h3{margin:0 0 10px;color:#ffd54a;font-size:16px}.bk-card p{margin:0 0 12px;color:#90caf9;font-size:12.5px;line-height:1.45}.bk-meta-box{background:#111c33;border:1px solid #1e3a8a;border-radius:12px;padding:12px;margin-bottom:14px;font-size:12px;color:#b0c4de;line-height:1.6}.bk-meta-box b{color:#fff}.bk-folder-lbl{font-size:11px;color:#90caf9;margin-bottom:4px;letter-spacing:.3px;text-transform:uppercase;font-weight:700}.bk-folder-name{font-size:16px;font-weight:900;color:#ffd54a;word-break:break-all;line-height:1.25;background:#0b1220;border:1px dashed #3b82f6;border-radius:10px;padding:10px 12px;margin-bottom:6px;min-height:22px}.bk-folder-note{font-size:10.5px;color:#64748b;line-height:1.4;margin-bottom:10px}.bk-actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.bk-actions button{flex:1;min-width:85px;padding:12px 8px;border:none;border-radius:10px;font-weight:800;font-size:13px;cursor:pointer}.bk-btn-folder{background:#3b82f6;color:#fff}.bk-btn-save{background:#22c55e;color:#000}.bk-btn-restore{background:#f59e0b;color:#000}#bk-v5-status{text-align:center;font-size:12.5px;font-weight:700;padding:8px;border-radius:8px;border:1px solid #78350f;background:#1c1917;color:#f59e0b}.bk-menu-item{display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;color:inherit;font-size:15px;border:none;background:transparent;width:100%;text-align:left;font-family:inherit}.bk-menu-item:active{background:rgba(47,128,255,.12)}.bk-page-btn{display:block;width:100%;max-width:420px;margin:16px auto;padding:12px;border:1px solid #2f80ff;border-radius:10px;background:#111c33;color:#93c5fd;font-weight:800;font-size:14px;cursor:pointer}</style></head>
+<style id="cpp-scroll-fix">
+html, body {
+  width: 100% !important;
+  min-height: 100% !important;
+  height: auto !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  overscroll-behavior-y: contain;
+}
+body {
+  padding-bottom: calc(2.5rem + env(safe-area-inset-bottom, 0px)) !important;
+}
+.container {
+  padding-bottom: calc(3rem + env(safe-area-inset-bottom, 0px)) !important;
+  min-height: auto !important;
+}
+</style><style id="bk-v5-style">#bk-v5-panel{display:none;position:fixed;inset:0;z-index:9600;background:#0b1220;overflow:auto;padding:16px 14px 48px;color:#e8f0ff;font-family:system-ui,sans-serif;box-sizing:border-box}.bk-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;border-bottom:1px solid #1e3a8a;padding-bottom:10px;gap:10px}.bk-header h2{margin:0;font-size:15px;color:#ffd54a;line-height:1.3;flex:1}.bk-header h2 small{display:block;font-size:11px;color:#90caf9;font-weight:normal;margin-top:2px}.bk-close-btn{background:#1e3a8a;color:#fff;border:none;padding:8px 12px;border-radius:8px;font-weight:bold;cursor:pointer;flex-shrink:0}.bk-card{background:#0a1220;border:1.5px solid #2f80ff;border-radius:16px;padding:16px;margin:0 0 16px;box-shadow:0 4px 15px rgba(0,0,0,.3)}.bk-card h3{margin:0 0 10px;color:#ffd54a;font-size:16px}.bk-card p{margin:0 0 12px;color:#90caf9;font-size:12.5px;line-height:1.45}.bk-meta-box{background:#111c33;border:1px solid #1e3a8a;border-radius:12px;padding:12px;margin-bottom:14px;font-size:12px;color:#b0c4de;line-height:1.6}.bk-meta-box b{color:#fff}.bk-folder-lbl{font-size:11px;color:#90caf9;margin-bottom:4px;letter-spacing:.3px;text-transform:uppercase;font-weight:700}.bk-folder-name{font-size:16px;font-weight:900;color:#ffd54a;word-break:break-all;line-height:1.25;background:#0b1220;border:1px dashed #3b82f6;border-radius:10px;padding:10px 12px;margin-bottom:6px;min-height:22px}.bk-folder-note{font-size:10.5px;color:#64748b;line-height:1.4;margin-bottom:10px}.bk-actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.bk-actions button{flex:1;min-width:85px;padding:12px 8px;border:none;border-radius:10px;font-weight:800;font-size:13px;cursor:pointer}.bk-btn-folder{background:#3b82f6;color:#fff}.bk-btn-save{background:#22c55e;color:#000}.bk-btn-restore{background:#f59e0b;color:#000}#bk-v5-status{text-align:center;font-size:12.5px;font-weight:700;padding:8px;border-radius:8px;border:1px solid #78350f;background:#1c1917;color:#f59e0b}.bk-menu-item{display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;color:inherit;font-size:15px;border:none;background:transparent;width:100%;text-align:left;font-family:inherit}.bk-menu-item:active{background:rgba(47,128,255,.12)}.bk-page-btn{display:block;width:100%;max-width:420px;margin:16px auto;padding:12px;border:1px solid #2f80ff;border-radius:10px;background:#111c33;color:#93c5fd;font-weight:800;font-size:14px;cursor:pointer}</style></head>
 <body class="loading">
 
   <!-- ================= SPLASH ================= -->
@@ -4353,7 +4370,8 @@
 
 <!-- KMELL-PIN-START -->
 <style id="kmell-pin-style">
-#kmell-lock{position:fixed!important;top:0!important;left:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;z-index:2147483647!important;background:linear-gradient(160deg,#060d1a 0%,#0a1a36 45%,#061428 100%)!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;padding:16px!important;margin:0!important;transition:opacity .35s,transform .35s!important;font-family:system-ui,-apple-system,sans-serif!important;color:#e8f0ff!important;box-sizing:border-box!important;overflow-x:hidden!important;overflow-y:auto!important}#kmell-lock *{box-sizing:border-box!important;margin:0!important;padding:0!important;font-family:inherit!important;line-height:normal!important}#kmell-lock.hide{opacity:0!important;pointer-events:none!important;transform:scale(1.04)!important}#kmell-lock .lock-logo{width:75px!important;height:75px!important;border-radius:20px!important;flex-shrink:0!important;background:linear-gradient(145deg,#1e4d8c,#0c2a4a)!important;border:2px solid rgba(212,175,55,.55)!important;display:flex!important;align-items:center!important;justify-content:center!important;font-size:34px!important;margin-bottom:12px!important;box-shadow:0 8px 28px rgba(0,0,0,.45),0 0 20px rgba(212,175,55,.25)!important}#kmell-lock .lock-title{font-size:18px!important;color:#d4af37!important;letter-spacing:2px!important;margin-bottom:4px!important;font-weight:700!important;text-align:center!important;flex-shrink:0!important}#kmell-lock .lock-sub{font-size:13px!important;color:#7a9cc0!important;margin-bottom:16px!important;text-align:center!important;flex-shrink:0!important}#kmell-lock .pin-display{display:flex!important;gap:8px!important;margin-bottom:16px!important;justify-content:center!important;flex-shrink:0!important}#kmell-lock .pin-dot{width:14px!important;height:14px!important;border-radius:50%!important;border:2px solid #3b82f6!important;background:transparent!important;transition:all .15s!important}#kmell-lock .pin-dot.filled{background:#d4af37!important;border-color:#d4af37!important;box-shadow:0 0 12px rgba(212,175,55,.7)!important}#kmell-lock .pad{display:grid!important;grid-template-columns:repeat(3, minmax(0, 1fr))!important;gap:10px!important;width:100%!important;max-width:320px!important;margin:0 auto!important;flex-shrink:0!important;box-sizing:border-box!important}#kmell-lock .pad button{height:56px!important;width:100%!important;max-width:100%!important;min-width:0!important;border:none!important;border-radius:14px!important;background:linear-gradient(180deg,#ffe9a0 0%,#f0d060 28%,#d4af37 62%,#b8962e 100%)!important;color:#1a1200!important;font-size:22px!important;font-weight:800!important;padding:0!important;margin:0!important;cursor:pointer!important;-webkit-tap-highlight-color:transparent!important;border:1.5px solid rgba(255,244,196,.65)!important;box-shadow:0 5px 0 #7a6218,0 8px 16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.55)!important;transform:translateY(0)!important;transition:transform .08s ease,box-shadow .08s ease!important;display:flex!important;align-items:center!important;justify-content:center!important;line-height:1!important;box-sizing:border-box!important;overflow:hidden!important}#kmell-lock .pad button:active{transform:translateY(4px) scale(.96)!important;box-shadow:0 1px 0 #7a6218,0 2px 6px rgba(0,0,0,.4)!important}#kmell-lock .pad .del{background:linear-gradient(180deg,#7dd3fc 0%,#38bdf8 35%,#0284c7 100%)!important;color:#041428!important;font-size:18px!important;box-shadow:0 5px 0 #075985,0 8px 16px rgba(0,0,0,.4)!important}#kmell-lock .pad .del:active{box-shadow:0 1px 0 #075985,0 2px 6px rgba(0,0,0,.4)!important}#kmell-lock .pad .ok{background:linear-gradient(180deg,#86efac 0%,#22c55e 40%,#15803d 100%)!important;color:#052e16!important;font-size:22px!important;box-shadow:0 5px 0 #14532d,0 8px 16px rgba(0,0,0,.4)!important}#kmell-lock .pad .ok:active{box-shadow:0 1px 0 #14532d,0 2px 6px rgba(0,0,0,.4)!important}#kmell-lock .lock-err{color:#ef4444!important;font-size:12px!important;min-height:18px!important;margin-top:12px!important;text-align:center!important;font-weight:600!important;flex-shrink:0!important}#kmell-lock .lock-credit{position:absolute!important;bottom:16px!important;font-size:11px!important;color:#7a9cc0!important;text-align:center!important;width:100%!important;left:0!important}#kmell-lock .lock-credit span{color:#d4af37!important;font-weight:700!important}#kmell-lock .lock-actions{margin-top:12px!important;display:flex!important;gap:8px!important;justify-content:center!important;flex-wrap:wrap!important;flex-shrink:0!important}#kmell-lock .lock-actions button{padding:8px 14px!important;border-radius:10px!important;border:1px solid rgba(212,175,55,.4)!important;background:rgba(212,175,55,.12)!important;color:#f0d060!important;font-size:12px!important;font-weight:700!important;cursor:pointer!important}#kmell-lock .lock-timer{margin-top:8px!important;font-size:20px!important;font-weight:800!important;color:#f0d060!important;letter-spacing:2px!important;font-variant-numeric:tabular-nums!important;min-height:24px!important;text-align:center!important;flex-shrink:0!important}#kmell-lock.locked .pad button{opacity:.45!important;pointer-events:none!important}#kmell-lock .lock-change-box{display:none!important;width:100%!important;max-width:280px!important;margin-top:4px!important;text-align:center!important}#kmell-lock .lock-change-box.show{display:block!important}#kmell-lock .lock-change-box p{font-size:12px!important;color:#7a9cc0!important;margin:0 0 4px!important}#kmell-lock .lock-change-box .ch-steps{font-size:12px!important;color:#f0d060!important;margin-bottom:4px!important;font-weight:700!important}html.kmell-lock-active, html.kmell-lock-active body { overflow: hidden !important; touch-action: none !important; }
+#kmell-lock{position:fixed!important;top:0!important;left:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;z-index:2147483647!important;background:linear-gradient(160deg,#060d1a 0%,#0a1a36 45%,#061428 100%)!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;padding:16px!important;margin:0!important;transition:opacity .35s,transform .35s!important;font-family:system-ui,-apple-system,sans-serif!important;color:#e8f0ff!important;box-sizing:border-box!important;overflow-x:hidden!important;overflow-y:auto!important}#kmell-lock *{box-sizing:border-box!important;margin:0!important;padding:0!important;font-family:inherit!important;line-height:normal!important}#kmell-lock.hide{opacity:0!important;pointer-events:none!important;transform:scale(1.04)!important}#kmell-lock .lock-logo{width:75px!important;height:75px!important;border-radius:20px!important;flex-shrink:0!important;background:linear-gradient(145deg,#1e4d8c,#0c2a4a)!important;border:2px solid rgba(212,175,55,.55)!important;display:flex!important;align-items:center!important;justify-content:center!important;font-size:34px!important;margin-bottom:12px!important;box-shadow:0 8px 28px rgba(0,0,0,.45),0 0 20px rgba(212,175,55,.25)!important}#kmell-lock .lock-title{font-size:18px!important;color:#d4af37!important;letter-spacing:2px!important;margin-bottom:4px!important;font-weight:700!important;text-align:center!important;flex-shrink:0!important}#kmell-lock .lock-sub{font-size:13px!important;color:#7a9cc0!important;margin-bottom:16px!important;text-align:center!important;flex-shrink:0!important}#kmell-lock .pin-display{display:flex!important;gap:8px!important;margin-bottom:16px!important;justify-content:center!important;flex-shrink:0!important}#kmell-lock .pin-dot{width:14px!important;height:14px!important;border-radius:50%!important;border:2px solid #3b82f6!important;background:transparent!important;transition:all .15s!important}#kmell-lock .pin-dot.filled{background:#d4af37!important;border-color:#d4af37!important;box-shadow:0 0 12px rgba(212,175,55,.7)!important}#kmell-lock .pad{display:grid!important;grid-template-columns:repeat(3, minmax(0, 1fr))!important;gap:10px!important;width:100%!important;max-width:320px!important;margin:0 auto!important;flex-shrink:0!important;box-sizing:border-box!important}#kmell-lock .pad button{height:56px!important;width:100%!important;max-width:100%!important;min-width:0!important;border:none!important;border-radius:14px!important;background:linear-gradient(180deg,#ffe9a0 0%,#f0d060 28%,#d4af37 62%,#b8962e 100%)!important;color:#1a1200!important;font-size:22px!important;font-weight:800!important;padding:0!important;margin:0!important;cursor:pointer!important;-webkit-tap-highlight-color:transparent!important;border:1.5px solid rgba(255,244,196,.65)!important;box-shadow:0 5px 0 #7a6218,0 8px 16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.55)!important;transform:translateY(0)!important;transition:transform .08s ease,box-shadow .08s ease!important;display:flex!important;align-items:center!important;justify-content:center!important;line-height:1!important;box-sizing:border-box!important;overflow:hidden!important}#kmell-lock .pad button:active{transform:translateY(4px) scale(.96)!important;box-shadow:0 1px 0 #7a6218,0 2px 6px rgba(0,0,0,.4)!important}#kmell-lock .pad .del{background:linear-gradient(180deg,#7dd3fc 0%,#38bdf8 35%,#0284c7 100%)!important;color:#041428!important;font-size:18px!important;box-shadow:0 5px 0 #075985,0 8px 16px rgba(0,0,0,.4)!important}#kmell-lock .pad .del:active{box-shadow:0 1px 0 #075985,0 2px 6px rgba(0,0,0,.4)!important}#kmell-lock .pad .ok{background:linear-gradient(180deg,#86efac 0%,#22c55e 40%,#15803d 100%)!important;color:#052e16!important;font-size:22px!important;box-shadow:0 5px 0 #14532d,0 8px 16px rgba(0,0,0,.4)!important}#kmell-lock .pad .ok:active{box-shadow:0 1px 0 #14532d,0 2px 6px rgba(0,0,0,.4)!important}#kmell-lock .lock-err{color:#ef4444!important;font-size:12px!important;min-height:18px!im
+portant;margin-top:12px!important;text-align:center!important;font-weight:600!important;flex-shrink:0!important}#kmell-lock .lock-credit{position:absolute!important;bottom:16px!important;font-size:11px!important;color:#7a9cc0!important;text-align:center!important;width:100%!important;left:0!important}#kmell-lock .lock-credit span{color:#d4af37!important;font-weight:700!important}#kmell-lock .lock-actions{margin-top:12px!important;display:flex!important;gap:8px!important;justify-content:center!important;flex-wrap:wrap!important;flex-shrink:0!important}#kmell-lock .lock-actions button{padding:8px 14px!important;border-radius:10px!important;border:1px solid rgba(212,175,55,.4)!important;background:rgba(212,175,55,.12)!important;color:#f0d060!important;font-size:12px!important;font-weight:700!important;cursor:pointer!important}#kmell-lock .lock-timer{margin-top:8px!important;font-size:20px!important;font-weight:800!important;color:#f0d060!important;letter-spacing:2px!important;font-variant-numeric:tabular-nums!important;min-height:24px!important;text-align:center!important;flex-shrink:0!important}#kmell-lock.locked .pad button{opacity:.45!important;pointer-events:none!important}#kmell-lock .lock-change-box{display:none!important;width:100%!important;max-width:280px!important;margin-top:4px!important;text-align:center!important}#kmell-lock .lock-change-box.show{display:block!important}#kmell-lock .lock-change-box p{font-size:12px!important;color:#7a9cc0!important;margin:0 0 4px!important}#kmell-lock .lock-change-box .ch-steps{font-size:12px!important;color:#f0d060!important;margin-bottom:4px!important;font-weight:700!important}html.kmell-lock-active, html.kmell-lock-active body { overflow: hidden !important; touch-action: none !important; }
 </style>
 <div id="kmell-lock"><div class="lock-logo">🔑</div><div class="lock-title" id="kmell-lock-title">APP</div><div class="lock-sub" id="kmell-lock-sub">Ingresa tu PIN y toca ✓</div><div class="pin-display" id="kmell-pin-dots"><div class="pin-dot"></div><div class="pin-dot"></div><div class="pin-dot"></div><div class="pin-dot"></div><div class="pin-dot"></div><div class="pin-dot"></div><div class="pin-dot"></div><div class="pin-dot"></div></div><div class="pad" id="kmell-pad"><button type="button" data-n="1">1</button><button type="button" data-n="2">2</button><button type="button" data-n="3">3</button><button type="button" data-n="4">4</button><button type="button" data-n="5">5</button><button type="button" data-n="6">6</button><button type="button" data-n="7">7</button><button type="button" data-n="8">8</button><button type="button" data-n="9">9</button><button type="button" class="del" data-n="del">⌫</button><button type="button" data-n="0">0</button><button type="button" class="ok" data-n="ok">✓</button></div><div class="lock-timer" id="kmell-lock-timer"></div><div class="lock-err" id="kmell-lock-err"></div><div class="lock-actions"><button type="button" id="kmell-change-pin">Cambiar clave</button></div><div class="lock-change-box" id="kmell-change-box"><div class="ch-steps" id="kmell-ch-step">Paso 1: PIN actual</div><p>Introduce el PIN y toca ✓ · 2 a 8 dígitos</p></div><div class="lock-credit">Creada por <span>kmell@hotmail.com</span></div></div>
 <script>
@@ -4520,9 +4538,12 @@ else initLock();
 })();
 </script>
 <!-- KMELL-PIN-END -->
-<div id="bk-v5-panel"><div class="bk-header"><h2 id="bk-v5-title">Backup automático<small>Carpeta · auto · sobrescritura</small></h2><button type="button" class="bk-close-btn" id="bk-v5-close">✖</button></div><div class="bk-card"><h3>📦 Backup automático</h3><p>Carpeta fijada <b>para siempre</b>. Al cerrar se <b>sobrescribe</b> <code>backup.json</code>. Auto cada 25&nbsp;s. Restauración <b>no destructiva</b>.</p><div class="bk-meta-box"><div class="bk-folder-lbl">📁 Carpeta elegida</div><div class="bk-folder-name" id="bk-v5-folder">—</div><div class="bk-folder-note">⚠️ El navegador no permite mostrar la ruta completa (C:\…, /Users/…) por seguridad. Verifica que el nombre coincida con la carpeta donde quieres guardar.</div><div>📄 <b>Archivo:</b> <code>backup.json</code></div><div>🕒 <b>Último:</b> <span id="bk-v5-last" style="color:#22c55e">—</span></div></div><div class="bk-actions"><button type="button" class="bk-btn-folder" id="bk-v5-btn-folder">📁 Elegir carpeta</button><button type="button" class="bk-btn-save" id="bk-v5-btn-save">💾 Guardar</button><button type="button" class="bk-btn-restore" id="bk-v5-btn-restore">📥 Restaurar</button></div><div id="bk-v5-status">🟡 Estado: Sin carpeta backup</div></div></div><script>(function(){
+<div id="bk-v5-panel"><div class="bk-header"><h2 id="bk-v5-title">Backup automático<small>Carpeta · auto · sobrescritura</small></h2><button type="button" class="bk-close-btn" id="bk-v5-close">✖</button></div><div class="bk-card"><h3>📦 Backup automático</h3><p>Backup profesional: guarda <code>backup_ControlP.json</code>. En Android usa <b>Descargar JSON</b> / <b>Subir JSON</b>. Carpeta sugerida: <code>backout_ControlP</code>. Auto cada 25&nbsp;s. Restauración <b>no destructiva</b>.</p><div class="bk-meta-box"><div class="bk-folder-lbl">📁 Carpeta elegida</div><div class="bk-folder-name" id="bk-v5-folder">—</div><div class="bk-folder-note">⚠️ El navegador no permite mostrar la ruta completa (C:\…, /Users/…) por seguridad. Verifica que el nombre coincida con la carpeta donde quieres guardar.</div><div>📄 <b>Archivo:</b> <code>backup_ControlP.json</code></div><div>🕒 <b>Último:</b> <span id="bk-v5-last" style="color:#22c55e">—</span></div></div><div class="bk-actions"><button type="button" class="bk-btn-folder" id="bk-v5-btn-folder">📁 Elegir carpeta</button><button type="button" class="bk-btn-save" id="bk-v5-btn-save">💾 Guardar</button><button type="button" class="bk-btn-restore" id="bk-v5-btn-restore">📥 Restaurar carpeta</button></div>
+<div class="bk-actions" style="margin-top:8px"><button type="button" class="bk-btn-save" id="bk-v5-btn-download" style="background:#0ea5e9">⬇️ Descargar JSON</button><button type="button" class="bk-btn-restore" id="bk-v5-btn-import" style="background:#8b5cf6">📤 Subir JSON</button></div>
+<input type="file" id="bk-v5-file-import" accept=".json,application/json" style="display:none">
+<p style="margin:8px 0 0;font-size:11px;color:#90caf9;line-height:1.45">Carpeta sugerida en Android:<br><code style="color:#ffd54a">Download/HTML/Control Personalizado/backout_ControlP</code><br>Archivo: <code style="color:#ffd54a">backup_ControlP.json</code></p><div id="bk-v5-status">🟡 Estado: Sin carpeta backup</div></div></div><script>(function(){
 if(window.__backupFinalV5)return;window.__backupFinalV5=true;
-var BACKUP_NAME='backup.json',DB_NAME='BackupDB_V5',HAS_KEY='bk_v5_has_folder',LAST_KEY='bk_v5_last_save',FOLDER_KEY='bk_v5_folder_name';
+var BACKUP_NAME='backup_ControlP.json',DB_NAME='BackupDB_V5',HAS_KEY='bk_v5_has_folder',LAST_KEY='bk_v5_last_save',FOLDER_KEY='bk_v5_folder_name';
 var dirHandle=null,saving=false,hasPermission=false,lastSaveIso=null,folderName=null;
 try{lastSaveIso=localStorage.getItem(LAST_KEY)||null;}catch(e){}
 try{folderName=localStorage.getItem(FOLDER_KEY)||null;}catch(e){}
@@ -4533,11 +4554,164 @@ async function ensurePerm(interactive){if(!dirHandle)return false;try{var p='pro
 function fmtLocal(iso){if(!iso)return '—';try{var d=new Date(iso);if(isNaN(d.getTime()))return iso;return d.toLocaleString();}catch(e){return iso;}}
 function folderLabel(){if(dirHandle){try{return dirHandle.name||folderName||'Carpeta backup';}catch(e){}}return folderName||'Sin carpeta backup';}
 function updateUI(){var status=document.getElementById('bk-v5-status'),elFolder=document.getElementById('bk-v5-folder'),elLast=document.getElementById('bk-v5-last'),title=document.getElementById('bk-v5-title'),hasFlag=false;try{hasFlag=localStorage.getItem(HAS_KEY)==='1';}catch(e){}if(title){var t=(document.title||'App').split(/[·|]/)[0].trim()||'App';title.innerHTML=t+'<small>Backup automático</small>';}if(elFolder)elFolder.textContent=folderLabel();if(elLast)elLast.textContent=fmtLocal(lastSaveIso);if(!status)return;if(dirHandle&&hasPermission){status.textContent='🟢 Estado: Carpeta backup lista';status.style.color='#22c55e';status.style.background='#064e3b';status.style.borderColor='#059669';}else if(dirHandle||hasFlag){status.textContent='🟡 Estado: Carpeta recordada — toca Guardar o Elegir carpeta';status.style.color='#f59e0b';status.style.background='#1c1917';status.style.borderColor='#78350f';}else{status.textContent='🔴 Estado: Sin carpeta backup';status.style.color='#ef4444';status.style.background='#450a0a';status.style.borderColor='#991b1b';}}
-async function saveToDisk(alertUser){if(alertUser===undefined)alertUser=true;if(!dirHandle){if(alertUser)alert('⚠️ Primero elige una carpeta de backup.');return false;}if(saving)return false;saving=true;try{var ok=await ensurePerm(!!alertUser);if(!ok){if(alertUser)alert('⚠️ Sin permiso.');updateUI();return false;}var fh=await dirHandle.getFileHandle(BACKUP_NAME,{create:true});var w=await fh.createWritable();var data={};for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);data[k]=localStorage.getItem(k);}var ts=new Date().toISOString();await w.write(JSON.stringify({app:document.title||'App',timestamp:ts,folder:folderLabel(),data:data},null,2));await w.close();lastSaveIso=ts;try{localStorage.setItem(LAST_KEY,ts);localStorage.setItem(FOLDER_KEY,folderLabel());localStorage.setItem(HAS_KEY,'1');}catch(e){}if(alertUser)alert('✅ backup.json sobrescrito\n\n📁 Carpeta: '+folderLabel()+'\n🕒 '+fmtLocal(ts)+'\n\n(La ruta absoluta no puede mostrarse por seguridad del navegador)');updateUI();return true;}catch(e){if(alertUser)alert('Error: '+(e&&e.message?e.message:e));return false;}finally{saving=false;}}
-function saveSilent(){if(dirHandle)saveToDisk(false).catch(function(){});}
-async function chooseFolder(){if(!window.showDirectoryPicker){alert('Usa Chrome o Edge.');return;}try{dirHandle=await window.showDirectoryPicker({mode:'readwrite'});await saveHandle(dirHandle);try{folderName=dirHandle.name||'Carpeta backup';localStorage.setItem(FOLDER_KEY,folderName);localStorage.setItem(HAS_KEY,'1');}catch(e){}await ensurePerm(true);alert('✅ Carpeta elegida:\n\n📁 '+folderLabel()+'\n\n⚠️ Verifica que sea la carpeta correcta. Por seguridad el navegador NO muestra la ruta completa (C:\\…, /Users/…).\n\nEl archivo backup.json se guardará dentro de esa carpeta.');await saveToDisk(true);updateUI();}catch(e){if(e&&e.name!=='AbortError')alert('Error: '+e.message);}}
-async function restoreFromDisk(){if(!dirHandle){alert('⚠️ Primero elige una carpeta de backup.');return;}try{if(!(await ensurePerm(true))){alert('⚠️ Sin permiso.');return;}var fh=await dirHandle.getFileHandle(BACKUP_NAME);var file=await fh.getFile();var parsed=JSON.parse(await file.text());if(!parsed||!parsed.data||typeof parsed.data!=='object'){alert('❌ Archivo backup inválido.');return;}var bak=parsed.data,added=0,updated=0,same=0,skipped=0;Object.keys(bak).forEach(function(k){var v=bak[k];if(v===null||v===undefined){skipped++;return;}var cur=null;try{cur=localStorage.getItem(k);}catch(e){}if(cur===null){try{localStorage.setItem(k,v);added++;}catch(e){skipped++;}}else if(cur!==v){try{localStorage.setItem(k,v);updated++;}catch(e){skipped++;}}else same++;});var msg='📥 Restauración no destructiva\n\n📁 Carpeta: '+(parsed.folder||folderLabel())+'\n🕒 '+fmtLocal(parsed.timestamp)+'\n\n➕ Nuevas: '+added+'\n♻️ Actualizadas: '+updated+'\n✓ Iguales: '+same+(skipped?'\n⚠ Omitidas: '+skipped:'')+'\n\nNo se borró nada extra.\n¿Recargar la app?';if(confirm(msg))location.reload();else updateUI();}catch(e){alert('No se encontró backup.json.');}}
-function bindUI(){var bf=document.getElementById('bk-v5-btn-folder'),bs=document.getElementById('bk-v5-btn-save'),br=document.getElementById('bk-v5-btn-restore'),bc=document.getElementById('bk-v5-close'),bp=document.getElementById('bk-v5-page-btn');if(bf)bf.onclick=chooseFolder;if(bs)bs.onclick=function(){saveToDisk(true);};if(br)br.onclick=restoreFromDisk;if(bc)bc.onclick=function(){var p=document.getElementById('bk-v5-panel');if(p)p.style.display='none';};if(bp)bp.onclick=function(){if(window.__showBackupView)window.__showBackupView();};updateUI();}
+
+function buildBackupPayload(){
+  var data={};
+  for(var i=0;i<localStorage.length;i++){
+    var k=localStorage.key(i);
+    if(k!=null) data[k]=localStorage.getItem(k);
+  }
+  var ts=new Date().toISOString();
+  return {app:document.title||'Control Personalizado Pro',timestamp:ts,folder:folderLabel(),file:BACKUP_NAME,data:data};
+}
+function downloadBackupJSON(){
+  try{
+    var payload=buildBackupPayload();
+    var blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement('a');
+    a.href=url;
+    a.download=BACKUP_NAME;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function(){try{URL.revokeObjectURL(url);}catch(e){}},4000);
+    lastSaveIso=payload.timestamp;
+    try{localStorage.setItem(LAST_KEY,lastSaveIso);localStorage.setItem(FOLDER_KEY,folderLabel()||'backout_ControlP');}catch(e){}
+    updateUI();
+    alert('✅ JSON descargado\n\n📄 '+BACKUP_NAME+'\n📁 Guárdalo en:\nDownload/HTML/Control Personalizado/backout_ControlP\n🕒 '+fmtLocal(lastSaveIso));
+    return true;
+  }catch(e){
+    alert('Error al descargar: '+(e&&e.message?e.message:e));
+    return false;
+  }
+}
+function applyBackupData(parsed){
+  var bak=null;
+  if(parsed&&parsed.data&&typeof parsed.data==='object') bak=parsed.data;
+  else if(parsed&&typeof parsed==='object') bak=parsed;
+  if(!bak||typeof bak!=='object') throw new Error('JSON de backup inválido');
+  var added=0,updated=0,same=0,skipped=0;
+  Object.keys(bak).forEach(function(k){
+    var v=bak[k];
+    if(v===null||v===undefined){skipped++;return;}
+    if(typeof v!=='string'){ try{v=String(v);}catch(e){skipped++;return;} }
+    var cur=null;
+    try{cur=localStorage.getItem(k);}catch(e){}
+    if(cur===null){try{localStorage.setItem(k,v);added++;}catch(e){skipped++;}}
+    else if(cur!==v){try{localStorage.setItem(k,v);updated++;}catch(e){skipped++;}}
+    else same++;
+  });
+  return {added:added,updated:updated,same:same,skipped:skipped,timestamp:parsed&&parsed.timestamp,folder:parsed&&parsed.folder};
+}
+async function saveToDisk(alertUser){
+  if(alertUser===undefined)alertUser=true;
+  if(!dirHandle){
+    // En Android / sin File System Access: descarga profesional
+    if(alertUser) return downloadBackupJSON();
+    return downloadBackupJSON();
+  }
+  if(saving)return false;
+  saving=true;
+  try{
+    var ok=await ensurePerm(!!alertUser);
+    if(!ok){
+      if(alertUser){
+        alert('⚠️ Sin permiso de carpeta.\nSe descargará el JSON para que lo guardes manualmente.');
+        return downloadBackupJSON();
+      }
+      updateUI();return false;
+    }
+    var payload=buildBackupPayload();
+    var fh=await dirHandle.getFileHandle(BACKUP_NAME,{create:true});
+    var w=await fh.createWritable();
+    await w.write(JSON.stringify(payload,null,2));
+    await w.close();
+    lastSaveIso=payload.timestamp;
+    try{localStorage.setItem(LAST_KEY,lastSaveIso);localStorage.setItem(FOLDER_KEY,folderLabel());localStorage.setItem(HAS_KEY,'1');}catch(e){}
+    if(alertUser)alert('✅ Backup guardado\n\n📄 '+BACKUP_NAME+'\n📁 Carpeta: '+folderLabel()+'\n🕒 '+fmtLocal(lastSaveIso));
+    updateUI();
+    return true;
+  }catch(e){
+    if(alertUser){
+      alert('No se pudo escribir en la carpeta.\nSe descargará el JSON.\n\n'+(e&&e.message?e.message:e));
+      return downloadBackupJSON();
+    }
+    return false;
+  }finally{saving=false;}
+}
+async function chooseFolder(){
+  if(!window.showDirectoryPicker){
+    alert('En esta app usa:\n\n⬇️ Descargar JSON\nluego guárdalo en:\nDownload/HTML/Control Personalizado/backout_ControlP\n\nPara restaurar: 📤 Subir JSON');
+    return;
+  }
+  try{
+    dirHandle=await window.showDirectoryPicker({mode:'readwrite'});
+    await saveHandle(dirHandle);
+    try{folderName=dirHandle.name||'backout_ControlP';localStorage.setItem(FOLDER_KEY,folderName);localStorage.setItem(HAS_KEY,'1');}catch(e){}
+    await ensurePerm(true);
+    alert('✅ Carpeta elegida: '+folderLabel()+'\n\nArchivo: '+BACKUP_NAME);
+    await saveToDisk(true);
+    updateUI();
+  }catch(e){
+    if(e&&e.name!=='AbortError')alert('Error: '+e.message);
+  }
+}
+async function restoreFromDisk(){
+  if(!dirHandle){
+    alert('Sin carpeta fijada.\nUsa 📤 Subir JSON y elige backup_ControlP.json');
+    var fi=document.getElementById('bk-v5-file-import');
+    if(fi) fi.click();
+    return;
+  }
+  try{
+    if(!(await ensurePerm(true))){alert('⚠️ Sin permiso.');return;}
+    var fh=await dirHandle.getFileHandle(BACKUP_NAME);
+    var file=await fh.getFile();
+    var parsed=JSON.parse(await file.text());
+    var r=applyBackupData(parsed);
+    var msg='📥 Restauración lista\n\n📁 '+(r.folder||folderLabel())+'\n🕒 '+fmtLocal(r.timestamp)+'\n\n➕ Nuevas: '+r.added+'\n♻️ Actualizadas: '+r.updated+'\n✓ Iguales: '+r.same+(r.skipped?'\n⚠ Omitidas: '+r.skipped:'')+'\n\n¿Recargar la app?';
+    if(confirm(msg)) location.reload(); else updateUI();
+  }catch(e){
+    alert('No se encontró '+BACKUP_NAME+' en la carpeta.\nUsa 📤 Subir JSON.\n\n'+(e&&e.message?e.message:e));
+  }
+}
+function importBackupFile(file){
+  if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(){
+    try{
+      var parsed=JSON.parse(String(reader.result||''));
+      var r=applyBackupData(parsed);
+      lastSaveIso=r.timestamp||new Date().toISOString();
+      try{localStorage.setItem(LAST_KEY,lastSaveIso);}catch(e){}
+      var msg='📤 JSON importado\n\n📄 '+(file.name||BACKUP_NAME)+'\n🕒 '+fmtLocal(r.timestamp)+'\n\n➕ Nuevas: '+r.added+'\n♻️ Actualizadas: '+r.updated+'\n✓ Iguales: '+r.same+(r.skipped?'\n⚠ Omitidas: '+r.skipped:'')+'\n\n¿Recargar ahora?';
+      if(confirm(msg)) location.reload(); else updateUI();
+    }catch(e){
+      alert('Archivo JSON inválido.\n'+(e&&e.message?e.message:e));
+    }
+  };
+  reader.onerror=function(){alert('No se pudo leer el archivo');};
+  reader.readAsText(file);
+}
+function bindUI(){
+  var bf=document.getElementById('bk-v5-btn-folder');
+  var bs=document.getElementById('bk-v5-btn-save');
+  var br=document.getElementById('bk-v5-btn-restore');
+  var bc=document.getElementById('bk-v5-close');
+  var bd=document.getElementById('bk-v5-btn-download');
+  var bi=document.getElementById('bk-v5-btn-import');
+  var fi=document.getElementById('bk-v5-file-import');
+  if(bf) bf.onclick=chooseFolder;
+  if(bs) bs.onclick=function(){saveToDisk(true);};
+  if(br) br.onclick=restoreFromDisk;
+  if(bd) bd.onclick=function(){downloadBackupJSON();};
+  if(bi) bi.onclick=function(){if(fi) fi.click();};
+  if(fi) fi.onchange=function(e){var f=e.target.files&&e.target.files[0]; if(f) importBackupFile(f); e.target.value='';};
+  if(bc) bc.onclick=function(){var p=document.getElementById('bk-v5-panel');if(p)p.style.display='none';};
+  updateUI();
+}
+
 window.__bkV5Bind=bindUI;
 window.__showBackupView=function(){var panel=document.getElementById('bk-v5-panel');if(panel)panel.style.display='block';try{document.querySelectorAll('#sidebar.open,.drawer.open,#drawer.open').forEach(function(el){el.classList.remove('open');});}catch(e){}if(typeof closeDrawer==='function')try{closeDrawer();}catch(e){}bindUI();};
 function ensureMenuItems(){if(document.querySelector('.bk-menu-item[data-bk-v5]'))return;var sels=['#menu','#drawer .drawer-nav','#drawer nav','.drawer-nav','#sidebar #menu','aside #menu','#drawer','#sidebar nav','.side-menu','.drawer-menu'];var menus=[];sels.forEach(function(s){document.querySelectorAll(s).forEach(function(el){if(menus.indexOf(el)<0)menus.push(el);});});menus.forEach(function(menu){if(menu.classList&&menu.classList.contains('bottom-nav'))return;if(menu.querySelector('.bk-menu-item[data-bk-v5]'))return;var btn=document.createElement('button');btn.type='button';btn.className='bk-menu-item';btn.setAttribute('data-bk-v5','1');btn.innerHTML='<span>📁</span><span>Backup</span>';btn.onclick=function(ev){if(ev)ev.preventDefault();if(window.__showBackupView)window.__showBackupView();};var anchor=null;menu.querySelectorAll('button,a,div').forEach(function(el){var tx=(el.textContent||'').toLowerCase();if(/modo letra|cerrar app|cerrar|salir|ajustes|config/.test(tx)&&!anchor)anchor=el;});if(anchor&&anchor.parentNode===menu)menu.insertBefore(btn,anchor);else menu.appendChild(btn);});}
@@ -4551,39 +4725,5 @@ window.addEventListener('pagehide',function(){saveSilent();scheduleClose();});
 document.addEventListener('visibilitychange',function(){if(document.hidden){saveSilent();scheduleClose();}else{if(closeTimer){clearTimeout(closeTimer);closeTimer=null;}updateUI();}});
 window.addEventListener('freeze',function(){saveSilent();},{capture:true});
 })();</script>
-<!-- FLOAT-BACKUP-FIX -->
-<style>
-#bk-v5-float-btn{
-  position:fixed!important;
-  bottom:calc(78px + env(safe-area-inset-bottom,0px))!important;
-  right:14px!important;
-  z-index:9500!important;
-  width:54px!important;height:54px!important;
-  border-radius:50%!important;
-  border:2px solid #f0d060!important;
-  background:linear-gradient(145deg,#1e4d8c,#0c2a4a)!important;
-  color:#f0d060!important;
-  font-size:24px!important;
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-  box-shadow:0 6px 20px rgba(0,0,0,.55),0 0 14px rgba(212,175,55,.45)!important;
-  cursor:pointer!important;
-  -webkit-tap-highlight-color:transparent!important;
-}
-#bk-v5-float-btn:active{transform:scale(.9)!important}
-</style>
-<button type="button" id="bk-v5-float-btn" title="Abrir Backup">📁</button>
-<script>
-(function(){
-  function openBk(){
-    if(window.__showBackupView){ window.__showBackupView(); return; }
-    var p = document.getElementById('bk-v5-panel');
-    if(p){ p.style.display = 'block'; }
-  }
-  var btn = document.getElementById('bk-v5-float-btn');
-  if(btn) btn.onclick = openBk;
-})();
-</script>
-<!-- /FLOAT-BACKUP-FIX -->
+
 </body></html>
